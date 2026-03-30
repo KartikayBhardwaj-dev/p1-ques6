@@ -1,0 +1,6 @@
+{
+  "prompt": "Cinematic documentary photograph of a lone hiker descending a rugged mountain landscape covered in dense fog. The hiker is blindfolded, moving cautiously downhill with hands slightly extended for balance, feeling the slope beneath their feet. The terrain is uneven with ridges and valleys, and through gaps in the fog a deeper valley can be seen in the far distance, while the hiker is heading toward a nearer, shallower valley. Wide-angle composition, realistic textures, natural environment. Golden hour lighting with soft diffused fog creating depth and atmosphere. No diagrams, no graphs, no text, no labels, no mathematical notation, no equations, no floating annotations, no non-physical elements, no neural network visuals, no data flow arrows, no UI elements. Everything in the scene must be physically real and plausible.",
+  "model": "Gemini 2.5 Flash Image (via Banana)",
+  "concept": "gradient descent",
+  "metaphor": "A blindfolded hiker moves downhill step-by-step using only the slope underfoot, unable to see the full landscape, representing local optimization without global knowledge."
+}
